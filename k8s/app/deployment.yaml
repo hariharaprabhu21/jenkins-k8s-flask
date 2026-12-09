@@ -30,7 +30,7 @@ spec:
             - containerPort: 5000
           readinessProbe:
             httpGet:
-              path: /health
+              path: /ready
               port: 5000
             initialDelaySeconds: 3
             periodSeconds: 5
