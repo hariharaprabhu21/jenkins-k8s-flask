@@ -7,7 +7,7 @@ VERSION = os.getenv("APP_VERSION", "dev")
 
 @app.route("/")
 def home():
-    return f"Hello from Hari's Jenkins + Kubernetes pipeline! Version: {VERSION}"
+    return f"Hello from Hari's Jenkins + Kubernetes pipeline (v2)! Version: {VERSION}"
 
 
 @app.route("/health")
